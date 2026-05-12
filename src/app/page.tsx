@@ -193,10 +193,10 @@ export default function Home() {
           <div className="max-w-2xl py-4 lg:py-8">
             <div className="hero-reveal mb-5 inline-flex items-center gap-2 rounded-md border border-[#9f2732]/16 bg-white/78 px-4 py-2 text-sm font-semibold text-[#7d1e28] shadow-sm backdrop-blur">
               <Sparkles size={16} />
-              India to Nepal wallet services
+              India to Nepal Remittance services
             </div>
             <h1 className="hero-reveal text-4xl font-semibold leading-[1.04] tracking-normal text-[#211817] sm:text-5xl lg:text-6xl">
-              Send money home through one trusted wallet.
+              Send money home through one trusted Way.
             </h1>
             <p className="hero-reveal mt-6 max-w-xl text-base leading-7 text-[#5c504d] sm:text-lg">
               MunalOnline helps customers move money from India to Nepal, recharge phones, pay internet bills, and manage everyday digital services from one professional platform.
@@ -394,7 +394,7 @@ export default function Home() {
             </p>
             <div className="mt-8 grid gap-4">
               {[
-                { icon: Phone, text: "+91 00000 00000" },
+                { icon: Phone, text: "+91 9512274078" },
                 { icon: Building2, text: "India operations, Nepal payout network" },
                 { icon: CreditCard, text: "Remittance, recharge, bills, and digital support" },
               ].map(({ icon: Icon, text }) => (
